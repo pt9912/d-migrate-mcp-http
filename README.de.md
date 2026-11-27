@@ -101,7 +101,7 @@ ausführen könnte — nicht auf Vorrat.
    URL-reservierte Zeichen (`@ : / ? # %`) vermeiden, damit sie in der URL
    nicht percent-encoded werden müssen. `.env` ist gitignored, wird nie
    committet.
-4. `make up` — zieht `ghcr.io/pt9912/d-migrate:1.14.1-native`,
+4. `make up` — zieht `ghcr.io/pt9912/d-migrate:1.16.0-native`,
    `postgis/postgis:18-3.6` (PostgreSQL 18 + PostGIS 3.6),
    `mcr.microsoft.com/mssql/server:2022-latest`,
    `mysql:8.4` und `gvenzl/oracle-free:23-faststart` (alle vier DB-Images
@@ -258,7 +258,7 @@ wenn sie fehlen).
 
 ## Upgrading
 
-Image-Tag in `docker-compose.yml` anheben (gepinnt auf `1.14.1-native`;
+Image-Tag in `docker-compose.yml` anheben (gepinnt auf `1.16.0-native`;
 derselbe Tag ohne `-native` ist das JVM-Image, z. B. fuer DEBUG-Logging),
 dann `make up`. Die vier DB-Images sind ebenfalls per Digest gepinnt: bewusst
 neu pinnen (die Compare-Zahlen der Erwartungsmatrix haengen daran, was die
