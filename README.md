@@ -99,7 +99,7 @@ speculatively.
    passwords should avoid URL-reserved characters (`@ : / ? # %`) so they
    don't need percent-encoding in the URL. `.env` is gitignored, never
    committed.
-4. `make up` — pulls `ghcr.io/pt9912/d-migrate:1.14.0`,
+4. `make up` — pulls `ghcr.io/pt9912/d-migrate:1.14.1`,
    `postgis/postgis:18-3.6` (PostgreSQL 18 + PostGIS 3.6),
    `mcr.microsoft.com/mssql/server:2022-latest`,
    `mysql:8.4` and `gvenzl/oracle-free:23-faststart` (all four DB images
@@ -252,7 +252,7 @@ metadata is readable and fail loudly if it is not).
 
 ## Upgrading
 
-Bump the image tag in `docker-compose.yml` (pinned to `1.14.0`), then
+Bump the image tag in `docker-compose.yml` (pinned to `1.14.1`), then
 `make up`. The four DB images are pinned by digest as well: re-pin them
 deliberately (the compare numbers in the expectation matrix depend on what
 the servers return on reverse), then run `make smoke` and review the diff.
