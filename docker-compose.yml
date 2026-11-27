@@ -116,9 +116,7 @@ services:
 
   d-migrate-mcp:
     # Native-Image (GraalVM). Das JVM-Image ist derselbe Tag ohne "-native".
-    # Bekannt (pt9912/d-migrate#88): Pagination ist im Native-Image defekt
-    # (nextCursor, resources/list, nextChunkCursor).
-    image: ghcr.io/pt9912/d-migrate:1.16.0-native
+    image: ghcr.io/pt9912/d-migrate:1.16.1-native
     container_name: d-migrate-mcp
     depends_on:
       postgres:
